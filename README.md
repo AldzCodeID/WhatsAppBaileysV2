@@ -1,11 +1,11 @@
-# 🌱 @itsliaaa/baileys
+# 🌱 AldzCodeID/WhatsAppBaileysV2
 
-[![Logo](https://files.catbox.moe/c5s9g0.jpg)](https://www.npmjs.com/package/@itsliaaa/baileys)
+[![Logo](https://files.catbox.moe/c5s9g0.jpg)](https://github.com/AldzCodeID/WhatsAppBaileysV2)
 
 <p align="center">
    A lightweight, dependency-minimal Baileys v7 fork with newsletter media upload fixes, interactive messages, albums, and extended message type support.
    <br><br>
-   <a href="https://www.npmjs.com/package/@itsliaaa/baileys">
+   <a href="[https://github.com/AldzCodeID/WhatsAppBaileysV2]">
       <img src="https://img.shields.io/npm/v/@itsliaaa/baileys?style=for-the-badge&logo=npm"/>
    </a>
    <a href="https://www.npmjs.com/package/@itsliaaa/baileys">
